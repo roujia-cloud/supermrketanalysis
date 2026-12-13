@@ -1,0 +1,8 @@
+.venv/
+.venv310/
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+pip_info.json
+pip-*.whl
